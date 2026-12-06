@@ -1,0 +1,19 @@
+/*
+ * Copyright The Zephyr Project Contributors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+&i2c0 {
+	status = "okay";
+
+	mlx90614_test: mlx90614@5a {
+		compatible = "melexis,mlx90614";
+		reg = <0x5a>;
+	};
+};
+
+/ {
+	aliases {
+		mlx90614 = &mlx90614_test;
+	};
+};
