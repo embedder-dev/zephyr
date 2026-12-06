@@ -1,0 +1,12 @@
+# Copyright The Zephyr Project Contributors
+# SPDX-License-Identifier: Apache-2.0
+
+description: |
+  Sensirion SPS30 particulate matter sensor, I2C interface.
+
+  The SEL pin must be connected to GND for I2C. The driver uses the unsigned
+  16-bit integer output format, which requires firmware version 2.0 or later.
+
+compatible: "sensirion,sps30"
+
+include: [sensor-device.yaml, i2c-device.yaml]
