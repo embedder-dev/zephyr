@@ -1,0 +1,16 @@
+# Copyright The Zephyr Project Contributors
+# SPDX-License-Identifier: Apache-2.0
+
+common:
+  tags:
+    - drivers
+    - sensor
+  platform_allow:
+    - native_sim
+  integration_platforms:
+    - native_sim
+tests:
+  drivers.sensor.sensirion.sps30: {}
+  drivers.sensor.sensirion.sps30.async:
+    extra_configs:
+      - CONFIG_SENSOR_ASYNC_API=y

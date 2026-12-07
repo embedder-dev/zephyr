@@ -1778,3 +1778,8 @@ test_i2c_opt4048: opt4048@e7 {
 	compatible = "ti,opt4048";
 	reg = <0xe7>;
 };
+
+test_i2c_sps30: sps30@e9 {
+	compatible = "sensirion,sps30";
+	reg = <0xe9>;
+};

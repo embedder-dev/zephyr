@@ -1,0 +1,19 @@
+/*
+ * Copyright The Zephyr Project Contributors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+&i2c0 {
+	status = "okay";
+
+	sps30_test: sps30@69 {
+		compatible = "sensirion,sps30";
+		reg = <0x69>;
+	};
+};
+
+/ {
+	aliases {
+		sps30 = &sps30_test;
+	};
+};

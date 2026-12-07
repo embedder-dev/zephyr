@@ -1,0 +1,12 @@
+# Copyright The Zephyr Project Contributors
+# SPDX-License-Identifier: Apache-2.0
+
+config SENSOR_SPS30
+	bool "SPS30 particulate matter sensor"
+	default y
+	depends on DT_HAS_SENSIRION_SPS30_ENABLED
+	select I2C
+	select CRC
+	help
+	  Enable the driver for the Sensirion SPS30 particulate matter sensor
+	  over I2C.
