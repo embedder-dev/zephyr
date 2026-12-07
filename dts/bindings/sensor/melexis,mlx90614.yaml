@@ -1,0 +1,8 @@
+# Copyright The Zephyr Project Contributors
+# SPDX-License-Identifier: Apache-2.0
+
+description: Melexis MLX90614 infrared thermometer with SMBus interface.
+
+compatible: "melexis,mlx90614"
+
+include: [sensor-device.yaml, i2c-device.yaml]
